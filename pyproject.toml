@@ -1,3 +1,21 @@
+[project]
+name = "fast-zero"
+version = "0.1.0"
+description = "API mínima em FastAPI publicada por GitHub Actions no ambiente Inetz Lab"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "fastapi[standard]",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "taskipy",
+]
+
+[tool.pytest.ini_options]
+pythonpath = "."
 
 [tool.taskipy.tasks]
 run = "fastapi dev fast_zero/app.py"
